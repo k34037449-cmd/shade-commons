@@ -1,0 +1,8 @@
+name = "shade-commons"
+main = "worker.js"
+compatibility_date = "2026-12-10"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "404-page"
