@@ -5,10 +5,14 @@
   "type": "module",
   "scripts": {
     "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "node --watch server.js",
+    "deploy": "wrangler deploy"
   },
   "engines": {
     "node": ">=20"
   },
-  "description": "Shade discovery, pedestrian navigation and local partner prototype"
+  "description": "Shade discovery, pedestrian navigation and local partner prototype",
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
 }
